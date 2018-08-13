@@ -38,3 +38,5 @@ Now that I've got you thinking about pizza, here's the quick rundown on how you 
 All for what's got to be less than the price of priceless shoes: $50!
 
 And as a bonus, I'll even tell you how to make an ~~depressing~~ informative pizza dashboard!
+
+[**Step 1**: Get a Flic Button >>](Step-1.-Get-a-Flic-Button)
