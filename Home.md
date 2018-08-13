@@ -1,7 +1,7 @@
 # March Madness: DIY Pizza Hut Pie Tops
 
 <p align="center">
-<img width="90%" src="https://user-images.githubusercontent.com/10930201/44049832-d6160a12-9efa-11e8-94ed-0ca469390d0d.png">
+<img width="100%" src="https://user-images.githubusercontent.com/10930201/44049832-d6160a12-9efa-11e8-94ed-0ca469390d0d.png">
 </p>
 
 > UPDATE: YOU CAN [TRY AND NAB ONE OF 50 PAIRS OF PIE TOPS THIS YEAR](http://blog.pizzahut.com/dont-miss-a-second-of-march-madness-pizza-hut-unveils-the-pie-tops-ii-sneakers-that-order-pizza-and-pause-the-game-with-the-push-of-a-button/) AND THE NEW ONES CAN PAUSE YOUR TV (WE MIGHT TELL YOU HOW TO ADD THAT FEATURE SOON).
