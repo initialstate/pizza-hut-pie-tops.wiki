@@ -45,6 +45,6 @@ In order to get this data into a dashboard, we are going to stream it to <a href
 <img width="80%" alt="screen-shot-2017-03-22-at-4 13 48-pm" src="https://user-images.githubusercontent.com/10930201/44360118-6eb5a500-a47f-11e8-83f3-a1f957bb0dea.png">
 </p>
 
-Head on over to Initial State and check out your dashboard! After a little <a href="http://support.initialstate.com/knowledgebase/topics/102613-tiles">magicking around</a>, it might just be as 🍕-fied as mine. 😜
+Head on over to Initial State and check out your dashboard! After a little <a href="https://support.initialstate.com/hc/en-us/articles/360002665692-Introduction-to-Tiles">magicking around</a>, it might just be as 🍕-fied as mine. 😜
 
 [<< **Step 4**: Order Pizza from your Shoes](Step-4.-Order-Pizza-from-your-Shoes)
