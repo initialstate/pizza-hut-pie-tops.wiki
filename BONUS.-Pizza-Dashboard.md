@@ -1,3 +1,7 @@
+<p align="center">
+<img width="90%" alt="screen-shot-2017-03-22-at-3 56 44-pm" src="https://user-images.githubusercontent.com/10930201/44360255-f0a5ce00-a47f-11e8-9096-32128afd9fe3.png">
+</p>
+
 Generate so much pizza data that you just have to put it in a dashboard? Really want to see how much all that <del>happiness</del> pizza is costing you? No?
 
 Well I'm going to show you anyways. You can <em>automatically stream to an Initial State dashboard every time you order pizza</em>.
